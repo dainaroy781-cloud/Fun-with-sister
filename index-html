@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>দুই বোনের যুদ্ধ (The Sibling War)</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #fce4ec; padding: 20px; }
+        .war-container { border: 3px dashed #ff4081; border-radius: 15px; background: white; padding: 20px; max-width: 500px; margin: auto; }
+        h2 { color: #c2185b; text-align: center; }
+        .status { background: #eee; padding: 10px; border-radius: 5px; margin-bottom: 10px; }
+        .action-log { color: #555; font-style: italic; }
+        .sister-box { display: flex; justify-content: space-between; margin-top: 20px; }
+        .sister { padding: 15px; border-radius: 10px; width: 40%; text-align: center; color: white; }
+        .elder { background-color: #7b1fa2; }
+        .younger { background-color: #0288d1; }
+        .treat { text-align: center; margin-top: 20px; font-weight: bold; color: #388e3c; }
+    </style>
+</head>
+<body>
+
+<div class="war-container">
+    <h2>⚔️ বোন বনাম বোন ⚔️</h2>
+
+    <div class="status">
+        <strong>ঘটনা:</strong> ড্রইং রুমে রিমোট নিয়ে কাড়াকাড়ি চলছে।
+    </div>
+
+    <div class="action-log">
+        <ul>
+            <li>&lt;input type="shout" value="মাআআ! ও আমাকে মারছে!"&gt;</li>
+            <li>&lt;button class="steal-clothes"&gt;বড় বোনের আলমারি রেইড&lt;/button&gt;</li>
+            <li>&lt;meta name="complain" content="সব দোষ ওর!"&gt;</li>
+        </ul>
+    </div>
+
+    <div class="sister-box">
+        <div class="sister elder">
+            <strong>বড় বোন</strong><br>
+            <span>মোড: "মারকুটে"</span>
+        </div>
+        <div class="sister younger">
+            <strong>ছোট বোন</strong><br>
+            <span>মোড: "কান্নাকাটি"</span>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="treat">
+        <p>&lt;div id="solution"&gt; বিকেলের ফুচকা + গসিপ &lt;/div&gt;</p>
+        <p>❤️ যুদ্ধের ফলাফল: আবারও প্রিয় বান্ধবী ❤️</p>
+    </div>
+</div>
+
+</body>
+</html>
